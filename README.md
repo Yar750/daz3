@@ -92,7 +92,6 @@ public:
     void info() override;
 };
 
-// Новый класс: автопарк, поле типа родительского класса Vehicle*
 class Fleet {
 private:
     string* fleetName;
@@ -117,7 +116,6 @@ public:
 ```cpp
 #include "vehicles.h"
 
-// ===================== Vehicle =====================
 Vehicle::Vehicle(string b, int y, double v, bool r) {
     cout << "[Vehicle Constructor]" << endl;
     brand = new string(b);
@@ -144,7 +142,6 @@ int Vehicle::getYear() { return *year; }
 double Vehicle::getEngineVolume() { return *engineVolume; }
 bool Vehicle::getIsRunning() { return *isRunning; }
 
-// ===================== Car =====================
 Car::Car(string b, int y, double v, bool r, int d) : Vehicle(b, y, v, r) {
     cout << "[Car Constructor]" << endl;
     doorsCount = new int(d);
@@ -171,7 +168,6 @@ void Car::info() {
         << ", заведён: " << (*isRunning ? "да" : "нет") << endl;
 }
 
-// ===================== Truck =====================
 Truck::Truck(string b, int y, double v, bool r, double p) : Vehicle(b, y, v, r) {
     cout << "[Truck Constructor]" << endl;
     payload = new double(p);
@@ -198,7 +194,6 @@ void Truck::info() {
         << ", заведён: " << (*isRunning ? "да" : "нет") << endl;
 }
 
-// ===================== ElectricCar =====================
 ElectricCar::ElectricCar(string b, int y, double v, bool r, int d, double c)
     : Car(b, y, v, r, d) {
     cout << "[ElectricCar Constructor]" << endl;
@@ -226,7 +221,6 @@ void ElectricCar::info() {
         << ", заведён: " << (*isRunning ? "да" : "нет") << endl;
 }
 
-// ===================== Fleet =====================
 Fleet::Fleet() {
     cout << "[Fleet Constructor]" << endl;
     mainVehicle = new Car();
@@ -454,7 +448,6 @@ public:
     void info() override;
 };
 
-// Новый класс: автопарк, поле типа родительского класса Vehicle*
 class Fleet {
 private:
     string* fleetName;
@@ -493,7 +486,6 @@ public:
 ```cpp
 #include "vehicles.h"
 
-// ===================== Vehicle =====================
 Vehicle::Vehicle(string b, int y, double v, bool r) {
     cout << "[Vehicle Constructor]" << endl;
     brand = new string(b);
@@ -520,7 +512,6 @@ int Vehicle::getYear() { return *year; }
 double Vehicle::getEngineVolume() { return *engineVolume; }
 bool Vehicle::getIsRunning() { return *isRunning; }
 
-// ===================== Car =====================
 Car::Car(string b, int y, double v, bool r, int d) : Vehicle(b, y, v, r) {
     cout << "[Car Constructor]" << endl;
     doorsCount = new int(d);
@@ -547,7 +538,6 @@ void Car::info() {
         << ", заведён: " << (*isRunning ? "да" : "нет") << endl;
 }
 
-// ===================== Truck =====================
 Truck::Truck(string b, int y, double v, bool r, double p) : Vehicle(b, y, v, r) {
     cout << "[Truck Constructor]" << endl;
     payload = new double(p);
@@ -574,7 +564,6 @@ void Truck::info() {
         << ", заведён: " << (*isRunning ? "да" : "нет") << endl;
 }
 
-// ===================== ElectricCar =====================
 ElectricCar::ElectricCar(string b, int y, double v, bool r, int d, double c)
     : Car(b, y, v, r, d) {
     cout << "[ElectricCar Constructor]" << endl;
@@ -602,7 +591,6 @@ void ElectricCar::info() {
         << ", заведён: " << (*isRunning ? "да" : "нет") << endl;
 }
 
-// ===================== Fleet =====================
 Fleet::Fleet() {
     cout << "[Fleet Constructor]" << endl;
     mainVehicle = new Car();
